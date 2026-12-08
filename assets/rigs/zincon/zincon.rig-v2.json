@@ -1,0 +1,126 @@
+{
+  "format": "zpr2-rig-2d-v2",
+  "character": "zincon",
+  "source": "../tpose/zincon.png",
+  "canvas": {
+    "width": 192,
+    "height": 192
+  },
+  "restPose": "T-pose",
+  "units": "source canvas pixels",
+  "parts": {
+    "root": {
+      "parent": null,
+      "pivot": [
+        96,
+        111
+      ]
+    },
+    "torso": {
+      "parent": "root",
+      "pivot": [
+        96,
+        111
+      ],
+      "asset": "zincon_torso.png"
+    },
+    "head": {
+      "parent": "torso",
+      "pivot": [
+        96,
+        56
+      ],
+      "asset": "zincon_head.png"
+    },
+    "upperarm_L": {
+      "parent": "torso",
+      "pivot": [
+        64,
+        59
+      ],
+      "asset": "zincon_upperarm_L.png"
+    },
+    "forearm_L": {
+      "parent": "upperarm_L",
+      "pivot": [
+        42,
+        59
+      ],
+      "asset": "zincon_forearm_L.png"
+    },
+    "upperarm_R": {
+      "parent": "torso",
+      "pivot": [
+        128,
+        59
+      ],
+      "asset": "zincon_upperarm_R.png"
+    },
+    "forearm_R": {
+      "parent": "upperarm_R",
+      "pivot": [
+        150,
+        59
+      ],
+      "asset": "zincon_forearm_R.png"
+    },
+    "thigh_L": {
+      "parent": "root",
+      "pivot": [
+        84,
+        121
+      ],
+      "asset": "zincon_thigh_L.png"
+    },
+    "lowerleg_L": {
+      "parent": "thigh_L",
+      "pivot": [
+        84,
+        148
+      ],
+      "asset": "zincon_lowerleg_L.png"
+    },
+    "thigh_R": {
+      "parent": "root",
+      "pivot": [
+        108,
+        121
+      ],
+      "asset": "zincon_thigh_R.png"
+    },
+    "lowerleg_R": {
+      "parent": "thigh_R",
+      "pivot": [
+        108,
+        148
+      ],
+      "asset": "zincon_lowerleg_R.png"
+    }
+  },
+  "notes": "Each body part is a full-canvas transparent RGBA PNG. T-pose art remains covered by the original foreground layers; hidden overlap pixels are synthesized from nearby limb pixels to reduce gaps when joints rotate.",
+  "drawOrderBackToFront": [
+    "lowerleg_L",
+    "lowerleg_R",
+    "thigh_L",
+    "thigh_R",
+    "upperarm_L",
+    "upperarm_R",
+    "forearm_L",
+    "forearm_R",
+    "torso",
+    "head"
+  ],
+  "hiddenJointPixels": {
+    "areas": [
+      "shoulders",
+      "elbows",
+      "hips",
+      "knees"
+    ],
+    "method": "extensions sampled from neighboring pixels of each limb, stored underneath fully opaque overlapping artwork at the T-pose",
+    "restPoseChangedPixels": 0,
+    "atlas": "zincon-rig-layers.png",
+    "atlasGrid": "5 columns \u00d7 2 rows; 192\u00d7192 cells, order matches parts list",
+    "limitations": "First-pass automatic edge extensions; inspect at larger bends. The overlap fill is not hand-painted detail."
+  }
+}
