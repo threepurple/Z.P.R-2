@@ -1,0 +1,101 @@
+{
+  "format": "zpr2-rig-2d-v1",
+  "character": "radia",
+  "source": "../tpose/radia.png",
+  "canvas": {
+    "width": 192,
+    "height": 192
+  },
+  "restPose": "T-pose",
+  "units": "source canvas pixels",
+  "parts": {
+    "root": {
+      "parent": null,
+      "pivot": [
+        96,
+        108
+      ]
+    },
+    "torso": {
+      "parent": "root",
+      "pivot": [
+        96,
+        108
+      ],
+      "asset": "radia_torso.png"
+    },
+    "head": {
+      "parent": "torso",
+      "pivot": [
+        96,
+        58
+      ],
+      "asset": "radia_head.png"
+    },
+    "upperarm_L": {
+      "parent": "torso",
+      "pivot": [
+        64,
+        61
+      ],
+      "asset": "radia_upperarm_L.png"
+    },
+    "forearm_L": {
+      "parent": "upperarm_L",
+      "pivot": [
+        40,
+        61
+      ],
+      "asset": "radia_forearm_L.png"
+    },
+    "upperarm_R": {
+      "parent": "torso",
+      "pivot": [
+        128,
+        61
+      ],
+      "asset": "radia_upperarm_R.png"
+    },
+    "forearm_R": {
+      "parent": "upperarm_R",
+      "pivot": [
+        152,
+        61
+      ],
+      "asset": "radia_forearm_R.png"
+    },
+    "thigh_L": {
+      "parent": "root",
+      "pivot": [
+        84,
+        118
+      ],
+      "asset": "radia_thigh_L.png"
+    },
+    "lowerleg_L": {
+      "parent": "thigh_L",
+      "pivot": [
+        84,
+        145
+      ],
+      "asset": "radia_lowerleg_L.png"
+    },
+    "thigh_R": {
+      "parent": "root",
+      "pivot": [
+        108,
+        118
+      ],
+      "asset": "radia_thigh_R.png"
+    },
+    "lowerleg_R": {
+      "parent": "thigh_R",
+      "pivot": [
+        108,
+        145
+      ],
+      "asset": "radia_lowerleg_R.png"
+    }
+  },
+  "notes": "Initial approximate cutout rig segmented automatically from the user-approved T-pose sprite. Every opaque pixel is assigned to one layer, so rest-pose composite reproduces the original. The source artwork has no hidden joint pixels; rotations expose transparent gaps. Before expressive animation, manually paint joint overlap and refine pivot positions; do not treat this as a final production rig."
+}
