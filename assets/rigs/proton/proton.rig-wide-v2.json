@@ -1,0 +1,129 @@
+{
+  "format": "zpr2-hierarchical-rig-wide-v2",
+  "character": "proton",
+  "source": "../tpose/proton.png",
+  "canvas": {
+    "width": 192,
+    "height": 192
+  },
+  "restPose": "T-pose",
+  "units": "source canvas pixels",
+  "parts": {
+    "root": {
+      "parent": null,
+      "pivot": [
+        96,
+        108
+      ]
+    },
+    "torso": {
+      "parent": "root",
+      "pivot": [
+        96,
+        108
+      ],
+      "asset": "proton_torso.png"
+    },
+    "head": {
+      "parent": "torso",
+      "pivot": [
+        96,
+        55
+      ],
+      "asset": "proton_head.png"
+    },
+    "upperarm_L": {
+      "parent": "torso",
+      "pivot": [
+        64,
+        58
+      ],
+      "asset": "proton_upperarm_L.png"
+    },
+    "forearm_L": {
+      "parent": "upperarm_L",
+      "pivot": [
+        42,
+        58
+      ],
+      "asset": "proton_forearm_L.png"
+    },
+    "upperarm_R": {
+      "parent": "torso",
+      "pivot": [
+        128,
+        58
+      ],
+      "asset": "proton_upperarm_R.png"
+    },
+    "forearm_R": {
+      "parent": "upperarm_R",
+      "pivot": [
+        150,
+        58
+      ],
+      "asset": "proton_forearm_R.png"
+    },
+    "thigh_L": {
+      "parent": "root",
+      "pivot": [
+        84,
+        118
+      ],
+      "asset": "proton_thigh_L.png"
+    },
+    "lowerleg_L": {
+      "parent": "thigh_L",
+      "pivot": [
+        84,
+        146
+      ],
+      "asset": "proton_lowerleg_L.png"
+    },
+    "thigh_R": {
+      "parent": "root",
+      "pivot": [
+        108,
+        118
+      ],
+      "asset": "proton_thigh_R.png"
+    },
+    "lowerleg_R": {
+      "parent": "thigh_R",
+      "pivot": [
+        108,
+        146
+      ],
+      "asset": "proton_lowerleg_R.png"
+    }
+  },
+  "notes": "Version 2: broad overlap with parent-child joint transforms. Exact T-pose reconstruction tested; broad angle pose tests included as PNGs. This is still a prototype rig, not final polished animation art.",
+  "drawOrderBackToFront": [
+    "lowerleg_L",
+    "lowerleg_R",
+    "thigh_L",
+    "thigh_R",
+    "upperarm_L",
+    "upperarm_R",
+    "forearm_L",
+    "forearm_R",
+    "torso",
+    "head"
+  ],
+  "hiddenJointPixels": {
+    "shoulderSocketPx": 32,
+    "elbowOverlapPx": 22,
+    "hipOverlapPx": 30,
+    "kneeOverlapPx": 20,
+    "restPoseChangedPixelCount": 0,
+    "testPoses": [
+      "arms-overhead",
+      "elbows-folded",
+      "wide-legs",
+      "deep-bend"
+    ],
+    "hierarchicalTransforms": "forearm pivot follows rotated upper arm; shin pivot follows rotated thigh",
+    "method": "hidden limb pixels copied from adjacent limb colors only under original fully opaque cover pixels",
+    "limits": "Automated edge fill and approximate segmentation; wide angle tests are diagnostic. May require hand cleanup for polished game animation."
+  }
+}
