@@ -22,7 +22,7 @@
         96,
         108
       ],
-      "asset": "proton_torso.png"
+      "asset": "proton_torso_wide-v2.png"
     },
     "head": {
       "parent": "torso",
@@ -30,7 +30,7 @@
         96,
         55
       ],
-      "asset": "proton_head.png"
+      "asset": "proton_head_wide-v2.png"
     },
     "upperarm_L": {
       "parent": "torso",
@@ -38,7 +38,7 @@
         64,
         58
       ],
-      "asset": "proton_upperarm_L.png"
+      "asset": "proton_upperarm_L_wide-v2.png"
     },
     "forearm_L": {
       "parent": "upperarm_L",
@@ -46,7 +46,7 @@
         42,
         58
       ],
-      "asset": "proton_forearm_L.png"
+      "asset": "proton_forearm_L_wide-v2.png"
     },
     "upperarm_R": {
       "parent": "torso",
@@ -54,7 +54,7 @@
         128,
         58
       ],
-      "asset": "proton_upperarm_R.png"
+      "asset": "proton_upperarm_R_wide-v2.png"
     },
     "forearm_R": {
       "parent": "upperarm_R",
@@ -62,7 +62,7 @@
         150,
         58
       ],
-      "asset": "proton_forearm_R.png"
+      "asset": "proton_forearm_R_wide-v2.png"
     },
     "thigh_L": {
       "parent": "root",
@@ -70,7 +70,7 @@
         84,
         118
       ],
-      "asset": "proton_thigh_L.png"
+      "asset": "proton_thigh_L_wide-v2.png"
     },
     "lowerleg_L": {
       "parent": "thigh_L",
@@ -78,7 +78,7 @@
         84,
         146
       ],
-      "asset": "proton_lowerleg_L.png"
+      "asset": "proton_lowerleg_L_wide-v2.png"
     },
     "thigh_R": {
       "parent": "root",
@@ -86,7 +86,7 @@
         108,
         118
       ],
-      "asset": "proton_thigh_R.png"
+      "asset": "proton_thigh_R_wide-v2.png"
     },
     "lowerleg_R": {
       "parent": "thigh_R",
@@ -94,7 +94,7 @@
         108,
         146
       ],
-      "asset": "proton_lowerleg_R.png"
+      "asset": "proton_lowerleg_R_wide-v2.png"
     }
   },
   "notes": "Version 2: broad overlap with parent-child joint transforms. Exact T-pose reconstruction tested; broad angle pose tests included as PNGs. This is still a prototype rig, not final polished animation art.",
